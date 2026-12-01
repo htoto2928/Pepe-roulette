@@ -1,0 +1,1 @@
+{"name":"pepe-roulette-demo","version":"1.0.0","private":true,"type":"module","description":"Telegram Mini App — virtual collectible gifts simulator","scripts":{"start":"node server.mjs","test":"node --test tests/*.test.mjs","bot:setup":"node setup-bot.mjs"},"engines":{"node":">=22"}}
