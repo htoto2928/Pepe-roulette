@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#351033"><meta name="description" content="PEPE ROULETTE — бесплатный симулятор коллекционных подарков Telegram">
+<title>PEPE ROULETTE</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" id="app">
+<header class="top">
+ <div class="brand"><div class="brandmark">🐸</div><div><strong>PEPE <i>ROULETTE</i></strong><small>COLLECTIBLE GIFTS · DEMO</small></div><button class="iconbutton" id="info" aria-label="Правила и информация">ⓘ</button></div>
+ <div class="topline"><button class="pill referral" id="referral">↗ ПОДЕЛИТЬСЯ</button><button class="pill tickets" id="owned" aria-label="Инвентарь"><span id="count">0</span> 🎁</button><div class="pill balance" title="Игровой баланс"><span id="balance">1 000 000</span> <b>★</b></div></div>
+ <div class="marketbar"><span class="dot" id="marketdot"></span><span id="rate">Загрузка справочного курса…</span><button id="refresh" title="Обновить курс" aria-label="Обновить курс">⟳</button></div>
+</header>
+<main id="view" tabindex="-1"></main>
+<nav class="nav" aria-label="Разделы">
+ <button data-nav="home"><span>⌂</span>Главная</button><button data-nav="inventory"><span>▣</span>Инвентарь</button><button data-nav="roulette" class="active"><span>◉</span>Рулетка</button><button data-nav="market"><span>▤</span>Каталог</button><button data-nav="history"><span>◷</span>История</button>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="modal"><div class="modal-inner" id="modal-content"></div><button class="modal-close" aria-label="Закрыть">×</button></dialog>
+</div>
+<script src="app.js"></script>
+</body></html>
